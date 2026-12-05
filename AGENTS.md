@@ -11,7 +11,7 @@ This repository is **PUBLIC**. Everything committed here—including file conten
 Agents **MUST NOT**:
 
 - Copy, summarize, or mirror internal policies, private repository structures, private project names, source code, customer or personal data, operational logs, or credentials into this repository.
-- Reference internal-only file paths, private URLs, or confidential architectural details.
+- Reference internal-only file paths, local absolute machine paths, private URLs, or confidential architectural details.
 - Include unapproved legal claims (for example, claiming Kaiwen is an incorporated legal entity, holds certifications, or has commercial customers/employees).
 - Generate, redesign, or fabricate Kaiwen logos, color palettes, typography standards, or brand assets.
 
