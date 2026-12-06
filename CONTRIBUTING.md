@@ -63,3 +63,7 @@ Contributors are **not** required to disclose private prompts or confidential AI
 
 - All contributions are subject to maintainer review and merge discretion. Kaiwen Technologies is currently an early-stage independent organization, so review turnaround times are best-effort.
 - All participants are expected to uphold respectful, constructive collaboration as described in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+## 9. Documentation License
+
+This contribution guide is licensed under **CC BY 4.0**; see [license-docs.md](license-docs.md) for scope and exclusions.

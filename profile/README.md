@@ -32,9 +32,10 @@ Kaiwen's scope spans multiple areas of software and systems engineering:
 
 Kaiwen Technologies is currently in its early foundation stage as an independent technology development organization. Public community standards, documentation, and repositories are being established progressively.
 
-## Community & Contribution Resources
+## Community & Contact
 
 - [Contributing Guide](../CONTRIBUTING.md) — How to contribute and what to expect during review
-- [Code of Conduct](../CODE_OF_CONDUCT.md) — Community expectations and respectful collaboration
-- [Security Policy](../SECURITY.md) — Responsible vulnerability disclosure guidance
-- [Support Guide](../SUPPORT.md) — Where to direct questions, bugs, feature requests, and feedback
+- [Code of Conduct](../CODE_OF_CONDUCT.md) — Community expectations (`conduct@kaiwen.com.tr` for confidential reports)
+- [Security Policy](../SECURITY.md) — Responsible vulnerability disclosure (Private Vulnerability Reporting where enabled, or `security@kaiwen.com.tr`)
+- [Support Guide](../SUPPORT.md) — Support routing (`support@kaiwen.com.tr` for non-sensitive assistance)
+- **General Inquiries:** `contact@kaiwen.com.tr`

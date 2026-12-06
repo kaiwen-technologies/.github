@@ -1,3 +1,4 @@
+# Licensed under CC BY 4.0 (see license-docs.md for scope and exclusions).
 name: Bug Report
 description: Report a reproducible bug or unexpected behavior.
 title: "[Bug]: "
@@ -7,7 +8,7 @@ body:
       value: |
         Thank you for reporting a bug! Please fill in the relevant details below.
 
-        **Warning:** Do **NOT** post credentials, API keys, personal data, or security vulnerabilities in public issues. For security issues, follow `SECURITY.md`.
+        **Warning:** Do **NOT** post credentials, API keys, personal data, or security vulnerabilities in public issues. For security issues, use GitHub Private Vulnerability Reporting where enabled or email `security@kaiwen.com.tr` (see `SECURITY.md`).
 
   - type: input
     id: summary

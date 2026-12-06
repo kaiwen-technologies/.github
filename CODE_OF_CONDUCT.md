@@ -29,21 +29,20 @@ Examples of unacceptable behavior include:
 
 ## 4. Reporting Conduct Concerns
 
-> **Draft Notice — Private Reporting Channel Pending:** Kaiwen Technologies is an early-stage independent organization without a dedicated moderation team or legal department. A verified private Kaiwen conduct-reporting contact channel has **not** yet been published.
->
-> - **Do NOT post confidential conduct reports or sensitive personal information in public GitHub Issues or Pull Requests.**
-> - For behavior that violates GitHub's own Acceptable Use Policies or Terms of Service (such as harassment, doxxing, or spam), you may report the content or user directly through **GitHub Platform Abuse Reporting** (`https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam`). Note that GitHub's abuse reporting is operated by GitHub for platform rules and is not a private Kaiwen moderation inbox.
+- **Confidential Reports:** Report unacceptable behavior privately to **`conduct@kaiwen.com.tr`**.
+- **Do NOT post confidential conduct reports or sensitive personal information in public GitHub Issues or Pull Requests.**
+- **Independent GitHub Platform Reporting:** For behavior that violates GitHub's own Acceptable Use Policies or Terms of Service (such as harassment, doxxing, or spam), you may also report the content or user directly through **GitHub Platform Abuse Reporting** (`https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam`). GitHub's abuse reporting is operated independently by GitHub for platform rules and is separate from Kaiwen's maintainer review.
 
 ## 5. Maintainer Responsibilities and Enforcement
 
-When a verified private reporting channel is active, repository maintainers will:
+Kaiwen Technologies is an early-stage independent organization without a dedicated moderation department or legal team. Reports sent to `conduct@kaiwen.com.tr` are reviewed by authorized maintainers on a best-effort basis:
 
-- Handle reports as confidentially as reasonably possible to protect the reporter's safety and privacy.
-- Review reported behavior fairly and proportionately (ranging from private clarification or warning to content removal, temporary restriction, or permanent ban from organization spaces).
-- Address conflicts of interest transparently: if a report involves a maintainer directly, that maintainer will avoid handling the complaint unilaterally where alternative resolution paths exist, or document the limitation honestly.
+- Maintainers will treat reports with care and restrict access as reasonably possible to protect the reporter's privacy, while noting that absolute confidentiality cannot be guaranteed where legal obligations or necessary enforcement actions require disclosure.
+- Reported behavior is addressed proportionately (ranging from private clarification or warning to content removal, temporary restriction, or permanent ban from organization spaces).
+- **Conflicts of Interest:** Because Kaiwen is currently maintained by a small founding leadership structure, we cannot promise an independent third-party investigation if a report directly involves a maintainer; in such cases, reporters may use GitHub Platform Abuse Reporting as an independent escalation path.
 
-## 6. Attribution
+## 6. Attribution and License
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, available at `https://www.contributor-covenant.org/version/2/1/code-of-conduct.html`.
 
-Contributor Covenant is released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Changes were made to reflect Kaiwen Technologies' current early-stage maintenance model, privacy protections, and reporting channel status.
+Contributor Covenant is released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Changes were made to reflect Kaiwen Technologies' early-stage maintenance model, privacy protections, and reporting contact (`conduct@kaiwen.com.tr`). See [license-docs.md](license-docs.md) for Kaiwen's scoped documentation license notice.
