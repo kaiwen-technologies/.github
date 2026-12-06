@@ -1,0 +1,67 @@
+# Licensed under CC BY 4.0 (see license-docs.md for scope and exclusions).
+name: Feature Request
+description: Propose a new feature, enhancement, or improvement.
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for sharing your idea! Please describe the problem and proposed improvement clearly. You do not need a full architecture document to open a proposal.
+
+        **Note:** Do not include confidential data, secrets, or security vulnerability details in public issues.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Unmet Need
+      description: What problem are you trying to solve, or what gap does this address?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the behavior, workflow, or capability you would like to see.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-benefit
+    attributes:
+      label: Expected Benefit
+      description: Who benefits from this change and how?
+    validations:
+      required: false
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Use Case
+      description: Provide a concrete example of how you would use this feature.
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered other approaches or workarounds?
+    validations:
+      required: false
+
+  - type: textarea
+    id: impact
+    attributes:
+      label: Potential Compatibility or Performance Impact
+      description: Mention any expected breaking changes, compatibility notes, or performance considerations if known.
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other helpful context, references, or links.
+    validations:
+      required: false
