@@ -4,43 +4,58 @@ This is the public organization-level `.github` repository for **Kaiwen Technolo
 
 ## Purpose and Scope
 
-This repository serves as the central home for Kaiwen's **public** GitHub presence and organization-wide community defaults:
+This repository serves as the central home for Kaiwen's **public** GitHub presence and organization-wide default community health files:
 
 - **Organization Profile:** Public overview rendered on the `kaiwen-technologies` GitHub organization page (`profile/README.md`).
-- **Community Health Defaults (Planned — CF-01):** Organization-wide default `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, and `.github/` issue and pull request templates.
-- **Starter Workflow Templates (Planned — CF-11):** Publicly safe GitHub Actions starter workflows under `workflow-templates/`.
+- **Community Health Defaults:** Organization-wide default `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, and `.github/` issue forms and pull request template.
+- **Public Engineering Information:** High-level, publicly shareable boundary documentation under `docs/`.
 - **Public Brand Assets (Planned — CF-07):** Approved public brand assets (such as official logos) once finalized and explicitly cleared for public distribution.
-- **Public Engineering Information:** High-level, publicly shareable engineering and boundary documentation under `docs/`.
+- **Starter Workflow Templates (Planned — CF-11):** Publicly safe GitHub Actions starter workflows under `workflow-templates/`.
 
 ## Repository Structure
 
-### Active in CF-00 (Foundation Bootstrap)
+### Active Files
 
 ```text
 .github/
-├── README.md                          # Repository purpose, scope, and navigation
-├── AGENTS.md                          # Operating rules for AI agents working in this repo
+├── README.md                                  # Repository purpose, scope, and navigation
+├── AGENTS.md                                  # Operating rules for AI agents working in this repo
+├── CONTRIBUTING.md                            # Organization-wide default contribution guide
+├── CODE_OF_CONDUCT.md                         # Community code of conduct (adapted from Contributor Covenant v2.1)
+├── SECURITY.md                                # Organization-wide default security reporting policy draft
+├── SUPPORT.md                                 # Support and communication guide
 ├── profile/
-│   └── README.md                      # Public GitHub organization profile draft
-└── docs/
-    └── public-private-boundary.md     # Public/private content boundary overview
+│   └── README.md                              # Public GitHub organization profile
+├── docs/
+│   └── public-private-boundary.md             # Public/private content boundary overview
+└── .github/
+    ├── PULL_REQUEST_TEMPLATE.md               # Organization-wide default pull request template
+    └── ISSUE_TEMPLATE/
+        ├── bug_report.yml                     # Structured bug report form
+        ├── feature_request.yml                # Structured feature request form
+        └── config.yml                         # Issue template chooser configuration
 ```
 
 ### Planned Additions (Subsequent Phases)
 
-The following directories and GitHub-recognized default community health files are intentionally deferred to later phases and are not created as empty placeholders:
+The following directories are intentionally deferred and not created as empty placeholders:
 
-- `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md` (CF-01)
-- `.github/ISSUE_TEMPLATE/` and `.github/PULL_REQUEST_TEMPLATE.md` (CF-01)
 - `assets/logos/` (CF-07, pending approved logo integration)
 - `workflow-templates/` (CF-11, public-safe starter workflows only)
 
-## Public/Private Information Boundary
+> **Note on Licensing:** GitHub does not support an organization-wide default `LICENSE` file. Each repository defines its own license terms explicitly; public visibility alone does not imply open-source licensing.
 
-Because this repository is **public**, every file, commit message, pull request, issue, workflow log, and artifact here is visible to anyone on the internet. Internal standards, private project details, credentials, and unpublished operational records do **not** belong in this repository.
+## Navigation
 
-See [Public/Private Content Boundary](docs/public-private-boundary.md) for the rules governing what may be published here.
+- [Organization Profile](profile/README.md)
+- [Contributing Guide](CONTRIBUTING.md)
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+- [Support Guide](SUPPORT.md)
+- [Public/Private Content Boundary](docs/public-private-boundary.md)
+- [AI Agent Operating Rules](AGENTS.md)
+- [Pull Request Template](.github/PULL_REQUEST_TEMPLATE.md)
 
 ## Current Status
 
-This repository is in the **CF-00 (Foundation Architecture & Repository Bootstrap)** phase. Content is currently in `DRAFT` status pending founder review and approval.
+This repository includes the **CF-01-A (Public Organization & Community Standards)** drafts prepared for local review prior to publication.

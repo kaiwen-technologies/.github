@@ -1,12 +1,16 @@
 # Kaiwen Technologies
 
-Kaiwen Technologies is an independent technology development organization building reliable, efficient, secure, and interoperable software and technology systems.
+**Kaiwen Technologies** is an independent technology development organization building reliable, efficient, secure, and interoperable software and technology systems.
 
-- Website: [kaiwen.com.tr](https://kaiwen.com.tr)
+- **Website:** [kaiwen.com.tr](https://kaiwen.com.tr)
 
-## Focus Areas
+## Mission
 
-Kaiwen's work spans multiple areas of software and systems engineering, including:
+We aim to design and build practical, high-performance systems that help individuals and organizations use technology more effectively—grounded in clarity, verifiable engineering, and long-term maintainability.
+
+## Engineering Focus Areas
+
+Kaiwen's scope spans multiple areas of software and systems engineering:
 
 - Artificial intelligence research and infrastructure
 - Developer tools and software products
@@ -15,19 +19,22 @@ Kaiwen's work spans multiple areas of software and systems engineering, includin
 - Hardware and embedded systems
 - Technology services and engineering infrastructure
 
-## Engineering Direction
-
-Our work is guided by a practical set of engineering principles:
+## Engineering Philosophy
 
 - **Simplicity & Progressive Complexity:** Start with clear, maintainable designs and add complexity only when justified by real requirements.
-- **Reliability & Maintainability:** Build systems that are predictable, testable, and sustainable over time.
+- **Reliability & Maintainability:** Build predictable, testable systems designed to remain understandable over time.
 - **Efficiency & Interoperability:** Respect hardware and operational resources while favoring open, composable interfaces.
 - **Security & Privacy by Design:** Treat security and user privacy as foundational properties rather than afterthoughts.
-- **Evidence-Based Engineering:** Ground architectural and technical decisions in measurable evidence and verification.
+- **Evidence-Based Engineering:** Ground technical claims and architectural decisions in reproducible verification.
 - **Local-First Where Appropriate:** Prefer local execution and user control when it improves privacy, latency, or resilience.
 
-## Organization Status
+## Organization Stage
 
-Kaiwen Technologies is currently in its early foundation stage. Public community standards, contribution guidelines, security disclosure policies, and project repositories are being established progressively.
+Kaiwen Technologies is currently in its early foundation stage as an independent technology development organization. Public community standards, documentation, and repositories are being established progressively.
 
-> This organization profile is an initial draft prepared during foundation bootstrap and is subject to review and updates.
+## Community & Contribution Resources
+
+- [Contributing Guide](../CONTRIBUTING.md) — How to contribute and what to expect during review
+- [Code of Conduct](../CODE_OF_CONDUCT.md) — Community expectations and respectful collaboration
+- [Security Policy](../SECURITY.md) — Responsible vulnerability disclosure guidance
+- [Support Guide](../SUPPORT.md) — Where to direct questions, bugs, feature requests, and feedback

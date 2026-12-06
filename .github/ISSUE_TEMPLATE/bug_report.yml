@@ -1,0 +1,110 @@
+name: Bug Report
+description: Report a reproducible bug or unexpected behavior.
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting a bug! Please fill in the relevant details below.
+
+        **Warning:** Do **NOT** post credentials, API keys, personal data, or security vulnerabilities in public issues. For security issues, follow `SECURITY.md`.
+
+  - type: input
+    id: summary
+    attributes:
+      label: Concise Summary
+      description: Briefly describe the bug in one sentence.
+      placeholder: "e.g. CLI crashes with exit code 1 when config file is empty"
+    validations:
+      required: true
+
+  - type: input
+    id: component
+    attributes:
+      label: Affected Repository or Component
+      description: Specify the affected module, package, or repository area if relevant.
+      placeholder: "e.g. parser, CLI, documentation"
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Version, Release, or Commit SHA
+      description: Which version, tag, or commit are you using?
+      placeholder: "e.g. v0.1.0 or commit abc1234"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Operating Environment
+      description: Operating system, runtime/compiler version, and relevant platform details.
+      placeholder: "e.g. Windows 11 / Python 3.13 / Linux x86_64"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to Reproduce
+      description: Provide clear, minimal steps to reproduce the issue.
+      placeholder: |
+        1. Run '...'
+        2. Pass input '...'
+        3. Observe error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected Behavior
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual Behavior
+      description: What actually happened?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized Logs or Supporting Evidence
+      description: Paste relevant error output or minimal logs. Remove any secrets, tokens, or personal data first.
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: regression
+    attributes:
+      label: Regression Information
+      description: Did this work in an earlier version? If so, which one?
+      placeholder: "e.g. Worked in v0.1.0, broke in v0.2.0 (or N/A)"
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Any other relevant details, workarounds, or links.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Pre-Submission Checks
+      options:
+        - label: I have searched existing issues to confirm this is not a duplicate.
+          required: true
+        - label: I confirm this report contains no credentials, personal data, or security vulnerability disclosures.
+          required: true
