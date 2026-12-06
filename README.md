@@ -66,6 +66,6 @@ The following directories are intentionally deferred and not created as empty pl
 - **Private vulnerability disclosure:** GitHub Private Vulnerability Reporting (where enabled) or `security@kaiwen.com.tr`
 - **Confidential conduct reports:** `conduct@kaiwen.com.tr`
 
-## Current Status
+## Repository Scope
 
-This repository contains the **CF-01-B** finalized public community standards prepared for local review prior to authorized publication.
+This repository provides Kaiwen Technologies' public organization overview, default community health documentation, issue and pull request templates, and scoped documentation licensing notice (`license-docs.md`). Individual organization repositories may define repository-specific policies or templates that take precedence over these defaults.

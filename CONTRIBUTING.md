@@ -47,7 +47,7 @@ Depending on the target repository, helpful contributions include:
 
 - **Never commit secrets:** Do not include API keys, tokens, passwords, private keys, `.env` files, or credentials in code, tests, logs, or pull requests.
 - **Protect personal and confidential data:** Use synthetic or properly sanitized data in examples, test fixtures, and issue logs.
-- **Do not report security vulnerabilities in public issues or pull requests:** Follow [SECURITY.md](SECURITY.md) instead.
+- **Do not report security vulnerabilities in public issues or pull requests:** Follow [SECURITY.md](https://github.com/kaiwen-technologies/.github/blob/main/SECURITY.md) instead.
 
 ## 7. Responsible AI-Assisted Contributions
 
@@ -62,8 +62,8 @@ Contributors are **not** required to disclose private prompts or confidential AI
 ## 8. Review Process and Respectful Collaboration
 
 - All contributions are subject to maintainer review and merge discretion. Kaiwen Technologies is currently an early-stage independent organization, so review turnaround times are best-effort.
-- All participants are expected to uphold respectful, constructive collaboration as described in [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+- All participants are expected to uphold respectful, constructive collaboration as described in [CODE_OF_CONDUCT.md](https://github.com/kaiwen-technologies/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## 9. Documentation License
 
-This contribution guide is licensed under **CC BY 4.0**; see [license-docs.md](license-docs.md) for scope and exclusions.
+This contribution guide is licensed under **CC BY 4.0**; see [license-docs.md](https://github.com/kaiwen-technologies/.github/blob/main/license-docs.md) for scope and exclusions.

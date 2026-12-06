@@ -11,10 +11,10 @@ This guide explains where to direct questions, bug reports, feature requests, an
 | **Usage questions & troubleshooting** | Target repository's `README.md`, docs, or GitHub Issues; for non-sensitive assistance not suited to a repository issue: `support@kaiwen.com.tr` | Check existing documentation and closed issues before reaching out. |
 | **Reproducible software defects** | Target repository's **GitHub Issues** (Bug Report form) | Preferred channel for bugs. Include reproduction steps, version/commit, and sanitized logs only. |
 | **Feature requests & enhancements** | Target repository's **GitHub Issues** (Feature Request form) | Search existing issues first; explain the problem and use case clearly. |
-| **Documentation improvements** | Target repository's **GitHub Issues** or **Pull Requests** | Small fixes and clarifications are welcome; follow [CONTRIBUTING.md](CONTRIBUTING.md). |
+| **Documentation improvements** | Target repository's **GitHub Issues** or **Pull Requests** | Small fixes and clarifications are welcome; follow [CONTRIBUTING.md](https://github.com/kaiwen-technologies/.github/blob/main/CONTRIBUTING.md). |
 | **Organization-level public feedback** | [`.github` repository Issues](https://github.com/kaiwen-technologies/.github/issues) | For non-sensitive feedback on organization profile or shared community templates. |
-| **Security vulnerabilities** | Follow [SECURITY.md](SECURITY.md) (GitHub Private Vulnerability Reporting where enabled, or `security@kaiwen.com.tr`) | **Never** report security vulnerabilities in public GitHub Issues or Pull Requests. |
-| **Confidential conduct reports** | Follow [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) (`conduct@kaiwen.com.tr`) | **Never** post confidential conduct reports in public GitHub Issues or Pull Requests. |
+| **Security vulnerabilities** | Follow [SECURITY.md](https://github.com/kaiwen-technologies/.github/blob/main/SECURITY.md) (GitHub Private Vulnerability Reporting where enabled, or `security@kaiwen.com.tr`) | **Never** report security vulnerabilities in public GitHub Issues or Pull Requests. |
+| **Confidential conduct reports** | Follow [CODE_OF_CONDUCT.md](https://github.com/kaiwen-technologies/.github/blob/main/CODE_OF_CONDUCT.md) (`conduct@kaiwen.com.tr`) | **Never** post confidential conduct reports in public GitHub Issues or Pull Requests. |
 | **General & commercial inquiries** | `contact@kaiwen.com.tr` | For general organizational or partnership inquiries. Visit [kaiwen.com.tr](https://kaiwen.com.tr) for general public information. |
 
 ## Before Opening an Issue
@@ -25,4 +25,4 @@ This guide explains where to direct questions, bug reports, feature requests, an
 
 ## Documentation License
 
-This document is licensed under **CC BY 4.0**; see [license-docs.md](license-docs.md) for scope and exclusions.
+This document is licensed under **CC BY 4.0**; see [license-docs.md](https://github.com/kaiwen-technologies/.github/blob/main/license-docs.md) for scope and exclusions.

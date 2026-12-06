@@ -58,4 +58,4 @@ Unless a repository's local security policy states otherwise, the following are 
 
 ## 9. Documentation License
 
-This document is licensed under **CC BY 4.0**; see [license-docs.md](license-docs.md) for scope and exclusions.
+This document is licensed under **CC BY 4.0**; see [license-docs.md](https://github.com/kaiwen-technologies/.github/blob/main/license-docs.md) for scope and exclusions.

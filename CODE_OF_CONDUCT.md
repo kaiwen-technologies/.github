@@ -45,4 +45,4 @@ Kaiwen Technologies is an early-stage independent organization without a dedicat
 
 This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org), version 2.1, available at `https://www.contributor-covenant.org/version/2/1/code-of-conduct.html`.
 
-Contributor Covenant is released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Changes were made to reflect Kaiwen Technologies' early-stage maintenance model, privacy protections, and reporting contact (`conduct@kaiwen.com.tr`). See [license-docs.md](license-docs.md) for Kaiwen's scoped documentation license notice.
+Contributor Covenant is released under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). Changes were made to reflect Kaiwen Technologies' early-stage maintenance model, privacy protections, and reporting contact (`conduct@kaiwen.com.tr`). See [license-docs.md](https://github.com/kaiwen-technologies/.github/blob/main/license-docs.md) for Kaiwen's scoped documentation license notice.

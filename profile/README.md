@@ -34,8 +34,9 @@ Kaiwen Technologies is currently in its early foundation stage as an independent
 
 ## Community & Contact
 
-- [Contributing Guide](../CONTRIBUTING.md) — How to contribute and what to expect during review
-- [Code of Conduct](../CODE_OF_CONDUCT.md) — Community expectations (`conduct@kaiwen.com.tr` for confidential reports)
-- [Security Policy](../SECURITY.md) — Responsible vulnerability disclosure (Private Vulnerability Reporting where enabled, or `security@kaiwen.com.tr`)
-- [Support Guide](../SUPPORT.md) — Support routing (`support@kaiwen.com.tr` for non-sensitive assistance)
+- [Contributing Guide](https://github.com/kaiwen-technologies/.github/blob/main/CONTRIBUTING.md) — How to contribute and what to expect during review
+- [Code of Conduct](https://github.com/kaiwen-technologies/.github/blob/main/CODE_OF_CONDUCT.md) — Community expectations (`conduct@kaiwen.com.tr` for confidential reports)
+- [Security Policy](https://github.com/kaiwen-technologies/.github/blob/main/SECURITY.md) — Responsible vulnerability disclosure (Private Vulnerability Reporting where enabled, or `security@kaiwen.com.tr`)
+- [Support Guide](https://github.com/kaiwen-technologies/.github/blob/main/SUPPORT.md) — Support routing (`support@kaiwen.com.tr` for non-sensitive assistance)
+- [Documentation License Notice](https://github.com/kaiwen-technologies/.github/blob/main/license-docs.md) — Scoped CC BY 4.0 terms for shared community docs
 - **General Inquiries:** `contact@kaiwen.com.tr`
