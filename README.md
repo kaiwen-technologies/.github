@@ -10,8 +10,8 @@ This repository serves as the central home for Kaiwen's **public** GitHub presen
 - **Community Health Defaults:** Organization-wide default `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `SUPPORT.md`, and `.github/` issue forms and pull request template.
 - **Scoped Documentation License:** CC BY 4.0 licensing notice for approved public community docs and templates (`license-docs.md`).
 - **Public Engineering Information:** High-level, publicly shareable boundary documentation under `docs/`.
-- **Public Brand Assets (Planned — CF-07):** Approved public brand assets (such as official logos) once finalized and explicitly cleared for public distribution.
-- **Starter Workflow Templates (Planned — CF-11):** Publicly safe GitHub Actions starter workflows under `workflow-templates/`.
+- **Public Brand Assets (Planned):** Approved public brand assets (such as official logos) once finalized and explicitly cleared for public distribution.
+- **Starter Workflow Templates (Planned):** Publicly safe GitHub Actions starter workflows under `workflow-templates/`.
 
 ## Repository Structure
 
@@ -42,8 +42,8 @@ This repository serves as the central home for Kaiwen's **public** GitHub presen
 
 The following directories are intentionally deferred and not created as empty placeholders:
 
-- `assets/logos/` (CF-07, pending approved logo integration)
-- `workflow-templates/` (CF-11, public-safe starter workflows only)
+- `assets/logos/` (pending approved logo integration)
+- `workflow-templates/` (public-safe starter workflows only)
 
 > **Note on Licensing:** GitHub does not support an organization-wide default `LICENSE` file. Kaiwen's public community documentation and contribution templates listed in [license-docs.md](license-docs.md) are licensed under CC BY 4.0; each software repository defines its own license terms independently, and public visibility alone does not imply open-source licensing.
 
