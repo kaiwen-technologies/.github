@@ -7,9 +7,9 @@ This document explains what content belongs in the public `kaiwen-technologies/.
 Only content intentionally prepared for public consumption may be stored in this repository:
 
 - **Organization Profile:** Public overview in `profile/README.md`.
-- **Community Health Defaults:** Public contribution guidelines, code of conduct, security vulnerability disclosure instructions, support guidance, and issue/PR templates (introduced in later phases).
-- **Public Brand Assets:** Explicitly approved public logo files and usage summaries (introduced in later phases).
-- **Public Starter Workflow Templates:** Generic, secret-free GitHub Actions starter workflows that contain no internal URLs, private repository references, or proprietary logic (introduced in later phases).
+- **Community Health Defaults:** Public contribution guidelines, code of conduct, security vulnerability disclosure instructions, support guidance, and issue/PR templates.
+- **Public Brand Assets:** Explicitly approved public logo files and usage summaries (when approved and available).
+- **Public Starter Workflow Templates:** Generic, secret-free GitHub Actions starter workflows that contain no internal URLs, private repository references, or proprietary logic (when approved and available).
 - **Public Engineering Information:** High-level, non-confidential documentation intended for external readers and contributors.
 
 ## 2. What MUST NOT Appear in `.github`
