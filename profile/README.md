@@ -1,42 +1,53 @@
-# Kaiwen Technologies
+<h1 align="center">Kaiwen Technologies</h1>
 
-**Kaiwen Technologies** is an independent technology development organization building reliable, efficient, secure, and interoperable software and technology systems.
+<p align="center"><strong>Intelligent systems. Efficient software. Developer infrastructure.</strong></p>
 
-- **Website:** [kaiwen.com.tr](https://kaiwen.com.tr)
+<p align="center">
+  <a href="https://kaiwen.com.tr">Website</a> ·
+  <a href="https://github.com/orgs/kaiwen-technologies/repositories">Repositories</a> ·
+  <a href="mailto:contact@kaiwen.com.tr">Contact</a>
+</p>
 
-## Mission
+## About
 
-We aim to design and build practical, high-performance systems that help individuals and organizations use technology more effectively—grounded in clarity, verifiable engineering, and long-term maintainability.
+Kaiwen Technologies is an independent technology development organization building intelligent systems, developer tools and software infrastructure.
 
-## Engineering Focus Areas
+We focus on practical engineering: reliable systems, efficient use of computing resources, privacy, interoperability and long-term maintainability.
 
-Kaiwen's scope spans multiple areas of software and systems engineering:
+## Products & developer tools
 
-- Artificial intelligence research and infrastructure
-- Developer tools and software products
-- Communication systems
-- Memory and knowledge management systems
-- Hardware and embedded systems
-- Technology services and engineering infrastructure
+| Project | Description | Status |
+| --- | --- | --- |
+| [Kaiwen UI](https://github.com/kaiwen-technologies/kaiwen-ui) | Content-first design system for web, desktop and mobile. [Documentation](https://ui.kaiwen.com.tr) | Beta |
+| [Kaiwen Quantization](https://github.com/kaiwen-technologies/kaiwen-quantization) | Model quantization and quality verification for ONNX and PyTorch. [Documentation](https://quantization.kaiwen.com.tr) | Alpha |
+| [Kaiwen Gateway](https://github.com/kaiwen-technologies/kaiwen-gateway) | Provider-agnostic communication gateway for real-time AI applications. | Experimental beta |
+| [Kaiwen Agent](https://github.com/kaiwen-technologies/kaiwen-agent) | Provider-neutral agent runtime and UI protocol. | Beta · maintenance |
 
-## Engineering Philosophy
+## Research & development
 
-- **Simplicity & Progressive Complexity:** Start with clear, maintainable designs and add complexity only when justified by real requirements.
-- **Reliability & Maintainability:** Build predictable, testable systems designed to remain understandable over time.
-- **Efficiency & Interoperability:** Respect hardware and operational resources while favoring open, composable interfaces.
-- **Security & Privacy by Design:** Treat security and user privacy as foundational properties rather than afterthoughts.
-- **Evidence-Based Engineering:** Ground technical claims and architectural decisions in reproducible verification.
-- **Local-First Where Appropriate:** Prefer local execution and user control when it improves privacy, latency, or resilience.
+| Project | Description | Status |
+| --- | --- | --- |
+| [Kaiwen Memory](https://github.com/kaiwen-technologies/kaiwen-memory) | Local-first, version-controlled memory infrastructure for AI agents. | Experimental · unreleased |
+| [Qne](https://github.com/kaiwen-technologies/qne) | Local-first modular personal workspace for Windows. | Pre-alpha |
+| [Qore](https://github.com/kaiwen-technologies/qore) | Framework-agnostic semantic UI engine for intent resolution and typed actions. | Pre-alpha |
+| [Qne Registry](https://github.com/kaiwen-technologies/qne-registry) | Module registry and source-first publishing pipeline for Qne. | Pre-alpha |
 
-## Organization Stage
+Project maturity, availability and licensing are defined in each repository. Experimental and pre-alpha projects are not production-ready.
 
-Kaiwen Technologies is currently in its early foundation stage as an independent technology development organization. Public community standards, documentation, and repositories are being established progressively.
+## Engineering principles
 
-## Community & Contact
+- **Simplicity:** Add complexity only when requirements justify it.
+- **Reliability:** Favor predictable, testable and maintainable systems.
+- **Efficiency:** Measure performance and resource usage rather than relying on assumptions.
+- **Security and privacy:** Design for user control and responsible data handling.
+- **Interoperability:** Favor composable interfaces and local-first execution where appropriate.
 
-- [Contributing Guide](https://github.com/kaiwen-technologies/.github/blob/main/CONTRIBUTING.md) — How to contribute and what to expect during review
-- [Code of Conduct](https://github.com/kaiwen-technologies/.github/blob/main/CODE_OF_CONDUCT.md) — Community expectations (`conduct@kaiwen.com.tr` for confidential reports)
-- [Security Policy](https://github.com/kaiwen-technologies/.github/blob/main/SECURITY.md) — Responsible vulnerability disclosure (Private Vulnerability Reporting where enabled, or `security@kaiwen.com.tr`)
-- [Support Guide](https://github.com/kaiwen-technologies/.github/blob/main/SUPPORT.md) — Support routing (`support@kaiwen.com.tr` for non-sensitive assistance)
-- [Documentation License Notice](https://github.com/kaiwen-technologies/.github/blob/main/license-docs.md) — Scoped CC BY 4.0 terms for shared community docs
-- **General Inquiries:** `contact@kaiwen.com.tr`
+## Community
+
+Contributions and technical feedback are welcome where project-specific policies permit them.
+
+[Contributing](https://github.com/kaiwen-technologies/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/kaiwen-technologies/.github/blob/main/SECURITY.md) · [Support](https://github.com/kaiwen-technologies/.github/blob/main/SUPPORT.md) · [Code of Conduct](https://github.com/kaiwen-technologies/.github/blob/main/CODE_OF_CONDUCT.md)
+
+---
+
+<p align="center"><a href="https://kaiwen.com.tr">kaiwen.com.tr</a></p>
